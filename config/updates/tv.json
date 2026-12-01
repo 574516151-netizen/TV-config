@@ -1,8 +1,8 @@
 {
   "packageName": "cn.livingtv.tv",
-  "versionCode": 45,
-  "versionName": "0.1.44-test",
-  "notes": "双端同步方向A升级（搜片与片源可控性全面进阶）：新增全网实时视频联想补全（输入中文或任意拼音首字母如PFD/ZHZ/QYN/LLDQ实时出片名建议，不再受内置词库限制）；在电影/电视剧顶栏新增可视化「源测速与开关」面板，支持一键实测家庭宽带下各片源真实TS网速(KB/s)、一键屏蔽慢源及管理自定义CMS；家庭WebDAV/NAS支持一键扫描目录并自动识别4K原盘与剧集分集归组，新增「家庭片库」直达分区与续播支持。",
-  "apkUrl": "https://github.com/574516151-netizen/TV-config/releases/download/v0.1.44-test/living-tv-tv-0.1.44-test.apk",
-  "sha256": "da5414cbb2866c3b557da8d67cac07d29a695c58b2d4607c8af5503491a751e9"
+  "versionCode": 46,
+  "versionName": "0.1.45-test",
+  "notes": "双端同步方向B升级（音乐/K歌体验精修）：新增全网实时音乐联想（支持中文与任意拼音首字母如ZJL/CYX/QT/DX秒出「猜你想听」热词），搜歌升级为网易云(含高清封面与直连ID)+酷我双源并发并全面适配中文输入与手机窄屏；新增下一首后台预热秒切与一键「换音源」(在网易云320K/QQ/酷我/JOOX间保留进度切换)；新增沉浸式「全屏大字歌词/KTV舞台」、可拖动进度条、旋转专辑封面与点击歌词直跳时间点，K歌专区全曲开放原唱/伴奏切换。",
+  "apkUrl": "https://github.com/574516151-netizen/TV-config/releases/download/v0.1.45-test/living-tv-tv-0.1.45-test.apk",
+  "sha256": "b500c661088e190309863a3dc4378f7444c0687a9e4ec32a5cb4db5a012b8cee"
 }
