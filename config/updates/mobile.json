@@ -1,8 +1,8 @@
 {
   "packageName": "cn.livingtv.mobile",
-  "versionCode": 44,
-  "versionName": "0.1.43-test",
-  "notes": "双端同步重磅升级：电影与电视剧首页接入豆瓣实时热榜并自动匹配非凡/电影天堂1080P高速片源，热门2026新片新剧直接置顶；修复影视搜索跨区搜不到（电视剧区搜《流浪地球》《抓娃娃》现可直出）并新增中文输入框与拼音首字母扩展（如输入PFD/LLDQ/QYN直搜全网片源）；修复少儿儿歌多多/SSS动画2004报错，接入国内高速镜像与贝乐虎/熊出没/猪猪侠/猫和老鼠等热门动画。",
-  "apkUrl": "https://github.com/574516151-netizen/TV-config/releases/download/v0.1.43-test/living-tv-mobile-0.1.43-test.apk",
-  "sha256": "01e65873db8d9edbf49d011eca4e510b73b289db2178a317521820ec5a21aaf5"
+  "versionCode": 45,
+  "versionName": "0.1.44-test",
+  "notes": "双端同步方向A升级（搜片与片源可控性全面进阶）：新增全网实时视频联想补全（输入中文或任意拼音首字母如PFD/ZHZ/QYN/LLDQ实时出片名建议，不再受内置词库限制）；在电影/电视剧顶栏新增可视化「源测速与开关」面板，支持一键实测家庭宽带下各片源真实TS网速(KB/s)、一键屏蔽慢源及管理自定义CMS；家庭WebDAV/NAS支持一键扫描目录并自动识别4K原盘与剧集分集归组，新增「家庭片库」直达分区与续播支持。",
+  "apkUrl": "https://github.com/574516151-netizen/TV-config/releases/download/v0.1.44-test/living-tv-mobile-0.1.44-test.apk",
+  "sha256": "6f2c0da61da73b0655c3d573cdbe288c1216c8355a6cc6e8a50af0ff4f2aa021"
 }
