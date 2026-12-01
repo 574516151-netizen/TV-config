@@ -1,8 +1,8 @@
 {
   "packageName": "cn.livingtv.mobile",
-  "versionCode": 46,
-  "versionName": "0.1.45-test",
-  "notes": "双端同步方向B升级（音乐/K歌体验精修）：新增全网实时音乐联想（支持中文与任意拼音首字母如ZJL/CYX/QT/DX秒出「猜你想听」热词），搜歌升级为网易云(含高清封面与直连ID)+酷我双源并发并全面适配中文输入与手机窄屏；新增下一首后台预热秒切与一键「换音源」(在网易云320K/QQ/酷我/JOOX间保留进度切换)；新增沉浸式「全屏大字歌词/KTV舞台」、可拖动进度条、旋转专辑封面与点击歌词直跳时间点，K歌专区全曲开放原唱/伴奏切换。",
-  "apkUrl": "https://github.com/574516151-netizen/TV-config/releases/download/v0.1.45-test/living-tv-mobile-0.1.45-test.apk",
-  "sha256": "da775244ab4713ba3acaa50016354b0abbf89ed4feaa0642840778ee640e7bb6"
+  "versionCode": 47,
+  "versionName": "0.1.46-test",
+  "notes": "双端同步影视流畅度/鲜度/丰富度全面升级（6大核心能力落地）：①全屏播放器升级可拖动进度条、实时网速显示、播放中一键「换线路」(含全网补搜备用源)与浮层「选集」；②将本机实测KB/s速率持久化并自动置顶最快源，首播缓冲门槛降至1.5s并支持下一集后台预测速；③豆瓣实时热榜扩容至全品类(院线新片/国产/美/韩/日/高分/动画)并放宽至全高速源并发匹配；④全部分类支持定向在线深挖与滑到底自动翻页，新增「热播综艺」并扩容纪录片/4K电影/Netflix片库；⑤内置实测高速CMS源池由5组扩至8组(新增U酷/闪电/最大4K)，支持批量粘贴与远程JSON/TVBox订阅一键导入；⑥影片详情页支持点击导演/主演直搜全部作品。",
+  "apkUrl": "https://github.com/574516151-netizen/TV-config/releases/download/v0.1.46-test/living-tv-mobile-0.1.46-test.apk",
+  "sha256": "605d3923aa687e6b5b1fb4eec53be7c5e7c647bfae4f1d6f5976a4ed96588d36"
 }
