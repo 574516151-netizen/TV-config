@@ -1,8 +1,8 @@
 {
   "packageName": "cn.livingtv.mobile",
-  "versionCode": 47,
-  "versionName": "0.1.46-test",
-  "notes": "双端同步影视流畅度/鲜度/丰富度全面升级（6大核心能力落地）：①全屏播放器升级可拖动进度条、实时网速显示、播放中一键「换线路」(含全网补搜备用源)与浮层「选集」；②将本机实测KB/s速率持久化并自动置顶最快源，首播缓冲门槛降至1.5s并支持下一集后台预测速；③豆瓣实时热榜扩容至全品类(院线新片/国产/美/韩/日/高分/动画)并放宽至全高速源并发匹配；④全部分类支持定向在线深挖与滑到底自动翻页，新增「热播综艺」并扩容纪录片/4K电影/Netflix片库；⑤内置实测高速CMS源池由5组扩至8组(新增U酷/闪电/最大4K)，支持批量粘贴与远程JSON/TVBox订阅一键导入；⑥影片详情页支持点击导演/主演直搜全部作品。",
-  "apkUrl": "https://github.com/574516151-netizen/TV-config/releases/download/v0.1.46-test/living-tv-mobile-0.1.46-test.apk",
-  "sha256": "605d3923aa687e6b5b1fb4eec53be7c5e7c647bfae4f1d6f5976a4ed96588d36"
+  "versionCode": 48,
+  "versionName": "0.1.47-test",
+  "notes": "双端同步新增独立「短剧 / 短视频」专区：内置 45,000+ 部 2026 日更全集短剧（热门/现代都市/女频甜宠/古装仙侠/反转爽剧/年代穿越/脑洞悬疑）与精选短视频（影视速看/搞笑/音乐现场/体育集锦/科普），独立过滤规则不污染电影/电视剧片库；专属播放器原生兼容 9:16 竖屏与 16:9 横屏，支持自动连播下一集/下条视频、手机上下滑切集、电视遥控器上下键切集、20集分组选集、进度续播、倍速与全网搜短剧。",
+  "apkUrl": "https://github.com/574516151-netizen/TV-config/releases/download/v0.1.47-test/living-tv-mobile-0.1.47-test.apk",
+  "sha256": "62be20bbaf205f2a63cd79bc2e73903ac1451dceb6fca19bfa6fe40864000e9e"
 }
