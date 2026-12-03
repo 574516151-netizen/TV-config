@@ -1,8 +1,8 @@
 {
   "packageName": "cn.livingtv.mobile",
-  "versionCode": 48,
-  "versionName": "0.1.47-test",
-  "notes": "双端同步新增独立「短剧 / 短视频」专区：内置 45,000+ 部 2026 日更全集短剧（热门/现代都市/女频甜宠/古装仙侠/反转爽剧/年代穿越/脑洞悬疑）与精选短视频（影视速看/搞笑/音乐现场/体育集锦/科普），独立过滤规则不污染电影/电视剧片库；专属播放器原生兼容 9:16 竖屏与 16:9 横屏，支持自动连播下一集/下条视频、手机上下滑切集、电视遥控器上下键切集、20集分组选集、进度续播、倍速与全网搜短剧。",
-  "apkUrl": "https://github.com/574516151-netizen/TV-config/releases/download/v0.1.47-test/living-tv-mobile-0.1.47-test.apk",
-  "sha256": "62be20bbaf205f2a63cd79bc2e73903ac1451dceb6fca19bfa6fe40864000e9e"
+  "versionCode": 49,
+  "versionName": "0.1.48-test",
+  "notes": "双端短剧专区三大升级：① 短剧源池由 3 个扩容至 10 个高速直连 .m3u8 源（新增 U酷/索尼/魔都/无尽/火狐/暴风/量子），覆盖海量 2026 日更爆款短剧且全网搜剧同步覆盖 10 源；② 同名短剧跨源自动聚合多条线路，播放器内新增「🔄 换源」线路面板与「🔍 全网找更多源」，遇单源异常自动无感切换备用线路；③ 新增「⚙ 源管理」弹窗，支持单源启停开关、自动共享影视专区自定义源，并支持粘贴标准 MacCMS 接口或订阅链接一键导入自定义短剧源。",
+  "apkUrl": "https://github.com/574516151-netizen/TV-config/releases/download/v0.1.48-test/living-tv-mobile-0.1.48-test.apk",
+  "sha256": "863b454acbbf98beedc2f0d65474a6c21a2cb4093785b1cb86e36d373bb69ecb"
 }
