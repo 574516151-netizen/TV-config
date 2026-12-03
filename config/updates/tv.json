@@ -1,8 +1,8 @@
 {
   "packageName": "cn.livingtv.tv",
-  "versionCode": 49,
-  "versionName": "0.1.48-test",
-  "notes": "双端短剧专区三大升级：① 短剧源池由 3 个扩容至 10 个高速直连 .m3u8 源（新增 U酷/索尼/魔都/无尽/火狐/暴风/量子），覆盖海量 2026 日更爆款短剧且全网搜剧同步覆盖 10 源；② 同名短剧跨源自动聚合多条线路，播放器内新增「🔄 换源」线路面板与「🔍 全网找更多源」，遇单源异常自动无感切换备用线路；③ 新增「⚙ 源管理」弹窗，支持单源启停开关、自动共享影视专区自定义源，并支持粘贴标准 MacCMS 接口或订阅链接一键导入自定义短剧源。",
-  "apkUrl": "https://github.com/574516151-netizen/TV-config/releases/download/v0.1.48-test/living-tv-tv-0.1.48-test.apk",
-  "sha256": "b1ea7bda7049db97c9480bdb1e179d8ad710c109d3f6c297cf6c5117578d5ab4"
+  "versionCode": 50,
+  "versionName": "0.1.49-test",
+  "notes": "双端同步落地「直播专区深度升级 + 手机↔电视局域网联动」：① 直播专区接入 DIYP 实时节目单（自动显示央视/卫视「正在播出」与「接下来」节目）、新增实时网速角标（⚡ MB/s）与高清画质标识、新增国产 IPTV TXT 与 M3U 双格式解析及同频道多线路自动合并容灾、支持远程 M3U/TXT 订阅保存与 6 小时自动刷新；② 新增零服务器零登录的「手机↔客厅电视局域网联动」：电视端内置轻量 HTTP/UDP 联动服务（同 Wi-Fi 自动发现，设置内展示本机 IP），手机端支持首页「📺 客厅联动」遥控器与四专区（直播/电影电视剧/短剧短视频/音乐K歌）一键「📺 投电视 / 推到电视唱」直达大屏播放。",
+  "apkUrl": "https://github.com/574516151-netizen/TV-config/releases/download/v0.1.49-test/living-tv-tv-0.1.49-test.apk",
+  "sha256": "a3c6bfe9bcc553f19f0c88d491b70052b0c3f67412ee7315e51718eccacc44bb"
 }
