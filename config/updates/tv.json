@@ -1,8 +1,8 @@
 {
   "packageName": "cn.livingtv.tv",
-  "versionCode": 51,
-  "versionName": "0.1.50-test",
-  "notes": "全模块安全加固、稳定性治理与性能精修（TV/Mobile 同步）：① 局域网联动防跨站/CSRF 拦截、设备配对 Token 鉴权、有界请求体与并发限流，支持少儿家长锁拦截、音乐冷启投播及跨区切回全屏直播；② WebDAV 凭据接入 AndroidKeyStore AES-GCM 静态加密，加固海报/音乐/影视防降级重定向与 APK 签名集合校验；③ 修复 TV 播放器遥控焦点、短剧缓冲看门狗与选集越界、影视退后台暂停保活、音乐频谱独立刷新流与少儿定时重组；④ 统一收敛全网并发连接池（实测线程数降低 25%–29%），补齐高频列表稳定 key 与回归测试。",
-  "apkUrl": "https://github.com/574516151-netizen/TV-config/releases/download/v0.1.50-test/living-tv-tv-0.1.50-test.apk",
-  "sha256": "9f1bf10727f20eba7b62f6e978911aa92aaca4b18443ea7ebf94b561f18f3cce"
+  "versionCode": 52,
+  "versionName": "0.1.51-test",
+  "notes": "双端 5 大核心体验专项修复：① 少儿专区修复「经典儿歌」错配非儿歌内容与「SSS英语动画」混入朵拉问题，并将 SSS 英语动画扩容至 20 套纯正 Super Simple Songs 专辑共 212 集；② 电视剧/电影的「今日实时更新」「2026当季热播」「全网热播」全面差异化排序（最新更新时间 vs 2026当季热度 vs 全年代口碑热度）；③「短视频」重构为抖音式打开即全屏自动播放沉浸流，支持上下滑动/遥控器上下键切视频及悬浮频道切换；④ 音乐专区接入网易云官方 MV 解析（最高 1080P），K 歌专区默认进入 MV 视频+底部同步大字歌词模式；⑤ K 歌原唱/伴唱升级双层引擎（优先匹配独立伴奏，同时内置 0 延迟实时 DSP 人声消除伴唱），所有歌曲与 MV 均可即时切换原唱/伴唱。",
+  "apkUrl": "https://github.com/574516151-netizen/TV-config/releases/download/v0.1.51-test/living-tv-tv-0.1.51-test.apk",
+  "sha256": "e2ac95385dea83a8ba52289567e9f07f5d05c6c44edfd87e2bc54201b46a9f5d"
 }
