@@ -1,8 +1,8 @@
 {
   "packageName": "cn.livingtv.tv",
-  "versionCode": 53,
-  "versionName": "0.1.52-test",
-  "notes": "少儿专区正式接入「儿歌多多」官方 13 大正版视频专辑（首批 384 集 HTTPS 直链 MP4，含多多儿歌、多多练舞功、真人舞蹈、幼儿舞蹈3D版、手指舞、古诗词、趣味汉字、三字经、多多故事、亲子游戏、学画画、爱手工），同时保留「经典儿歌」与 20 套 212 集纯正 SSS 英语动画，并继承 0.1.51 影视三榜单差异化、抖音式短视频沉浸流与音乐 MV/K 歌原伴唱实时切换。",
-  "apkUrl": "https://github.com/574516151-netizen/TV-config/releases/download/v0.1.52-test/living-tv-tv-0.1.52-test.apk",
-  "sha256": "8cf80b9b2d0e6bbb02b4fd8201687e9c9bc61a27ce98b0d949235bbfb97e71fb"
+  "versionCode": 54,
+  "versionName": "0.1.53-test",
+  "notes": "修复小米电视等部分电视芯片硬解儿歌多多非标准分辨率（848×478）视频时出现的左侧绿黄竖条与紫绿色度错位花屏问题：针对儿歌多多及非 32×8 对齐 480P 视频自动切换至系统 H.264 软解 + TextureView GPU 渲染，其余 1080P/4K 动画继续保持硬件解码流畅输出。",
+  "apkUrl": "https://github.com/574516151-netizen/TV-config/releases/download/v0.1.53-test/living-tv-tv-0.1.53-test.apk",
+  "sha256": "2b034faf3390113394e3a6452f500609e3b9957ae4066b99165d4e72ad3247c2"
 }
