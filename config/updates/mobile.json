@@ -1,8 +1,8 @@
 {
   "packageName": "cn.livingtv.mobile",
-  "versionCode": 52,
-  "versionName": "0.1.51-test",
-  "notes": "双端 5 大核心体验专项修复：① 少儿专区修复「经典儿歌」错配非儿歌内容与「SSS英语动画」混入朵拉问题，并将 SSS 英语动画扩容至 20 套纯正 Super Simple Songs 专辑共 212 集；② 电视剧/电影的「今日实时更新」「2026当季热播」「全网热播」全面差异化排序（最新更新时间 vs 2026当季热度 vs 全年代口碑热度）；③「短视频」重构为抖音式打开即全屏自动播放沉浸流，支持上下滑动/遥控器上下键切视频及悬浮频道切换；④ 音乐专区接入网易云官方 MV 解析（最高 1080P），K 歌专区默认进入 MV 视频+底部同步大字歌词模式；⑤ K 歌原唱/伴唱升级双层引擎（优先匹配独立伴奏，同时内置 0 延迟实时 DSP 人声消除伴唱），所有歌曲与 MV 均可即时切换原唱/伴唱。",
-  "apkUrl": "https://github.com/574516151-netizen/TV-config/releases/download/v0.1.51-test/living-tv-mobile-0.1.51-test.apk",
-  "sha256": "2d440de1d97175663050ad61326c2cadb2c427a5328b2a5de0799351f194c9f5"
+  "versionCode": 53,
+  "versionName": "0.1.52-test",
+  "notes": "少儿专区正式接入「儿歌多多」官方 13 大正版视频专辑（首批 384 集 HTTPS 直链 MP4，含多多儿歌、多多练舞功、真人舞蹈、幼儿舞蹈3D版、手指舞、古诗词、趣味汉字、三字经、多多故事、亲子游戏、学画画、爱手工），同时保留「经典儿歌」与 20 套 212 集纯正 SSS 英语动画，并继承 0.1.51 影视三榜单差异化、抖音式短视频沉浸流与音乐 MV/K 歌原伴唱实时切换。",
+  "apkUrl": "https://github.com/574516151-netizen/TV-config/releases/download/v0.1.52-test/living-tv-mobile-0.1.52-test.apk",
+  "sha256": "d5f01a472ef18b7d7c26bff37ce43b03117be1b8d30b8c432342cb92ba96a3eb"
 }
