@@ -1,8 +1,8 @@
 {
   "packageName": "cn.livingtv.tv",
-  "versionCode": 54,
-  "versionName": "0.1.53-test",
-  "notes": "修复小米电视等部分电视芯片硬解儿歌多多非标准分辨率（848×478）视频时出现的左侧绿黄竖条与紫绿色度错位花屏问题：针对儿歌多多及非 32×8 对齐 480P 视频自动切换至系统 H.264 软解 + TextureView GPU 渲染，其余 1080P/4K 动画继续保持硬件解码流畅输出。",
-  "apkUrl": "https://github.com/574516151-netizen/TV-config/releases/download/v0.1.53-test/living-tv-tv-0.1.53-test.apk",
-  "sha256": "2b034faf3390113394e3a6452f500609e3b9957ae4066b99165d4e72ad3247c2"
+  "versionCode": 55,
+  "versionName": "0.1.54-test",
+  "notes": "双端全专区 UI 与交互精修（0.1.54-test）：少儿专区升级海报封面卡片、自适应网格选集（当前集高亮）、全屏进度条与遥控左右键/手机双击快进快退 10 秒、左栏防抢焦与纵向焦点逃逸；同步修复音乐黑胶唱片横屏形变及 TV 底栏/顶栏裁剪、影视卡片元信息碰撞与无评分角标噪点、TV 首页「短剧/短视频」文字压图标，以及手机直播首页深蓝薄荷绿配色统一。",
+  "apkUrl": "https://github.com/574516151-netizen/TV-config/releases/download/v0.1.54-test/living-tv-tv-0.1.54-test.apk",
+  "sha256": "eadc896a145d6a5a8e72bf30a9911fbcc675de8462ba4d5c1306a9fde0d3e2ec"
 }
