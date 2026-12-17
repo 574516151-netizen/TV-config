@@ -1,8 +1,8 @@
 {
   "packageName": "cn.livingtv.mobile",
-  "versionCode": 55,
-  "versionName": "0.1.54-test",
-  "notes": "双端全专区 UI 与交互精修（0.1.54-test）：少儿专区升级海报封面卡片、自适应网格选集（当前集高亮）、全屏进度条与遥控左右键/手机双击快进快退 10 秒、左栏防抢焦与纵向焦点逃逸；同步修复音乐黑胶唱片横屏形变及 TV 底栏/顶栏裁剪、影视卡片元信息碰撞与无评分角标噪点、TV 首页「短剧/短视频」文字压图标，以及手机直播首页深蓝薄荷绿配色统一。",
-  "apkUrl": "https://github.com/574516151-netizen/TV-config/releases/download/v0.1.54-test/living-tv-mobile-0.1.54-test.apk",
-  "sha256": "6a40ab129caf45a5ee22ff085733e35ae3743e650c16f0f388c9492ccb741ff6"
+  "versionCode": 56,
+  "versionName": "0.1.55-test",
+  "notes": "少儿专区自动连播与切集体验升级（0.1.55-test）：儿歌多多、经典儿歌、SSS 英语与在线/本地动画播完一集后自动无缝连播下一集（默认开启，可在少儿设置中随时开关，仍严格遵守单次 20 分钟与每日上限护眼保护）；全屏播放底栏新增「⏮ 上一集 / ⏭ 下一集」快捷按钮，顶栏同步显示连播开关状态。",
+  "apkUrl": "https://github.com/574516151-netizen/TV-config/releases/download/v0.1.55-test/living-tv-mobile-0.1.55-test.apk",
+  "sha256": "f397ee2e23a5b458dcbcfa6e2ffa3d7a7cb7550d0e5190ddca3964ac7b3e0c00"
 }
